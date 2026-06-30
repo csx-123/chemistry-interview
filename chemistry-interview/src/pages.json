@@ -1,0 +1,94 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "化学片段教学陪练"
+      }
+    },
+    {
+      "path": "pages/mode/index",
+      "style": {
+        "navigationBarTitleText": "地区模式"
+      }
+    },
+    {
+      "path": "pages/topics/index",
+      "style": {
+        "navigationBarTitleText": "模板库"
+      }
+    },
+    {
+      "path": "pages/practice/index",
+      "style": {
+        "navigationBarTitleText": "专项训练"
+      }
+    },
+    {
+      "path": "pages/mock-interview/index",
+      "style": {
+        "navigationBarTitleText": "模拟面试"
+      }
+    },
+    {
+      "path": "pages/learning/index",
+      "style": {
+        "navigationBarTitleText": "学习记录"
+      }
+    },
+    {
+      "path": "pages/teaching-materials/index",
+      "style": {
+        "navigationBarTitleText": "教学材料"
+      }
+    },
+    {
+      "path": "pages/teaching-material-detail/index",
+      "style": {
+        "navigationBarTitleText": "材料详情"
+      }
+    },
+    {
+      "path": "pages/teaching-design-editor/index",
+      "style": {
+        "navigationBarTitleText": "后置独立模拟"
+      }
+    },
+    {
+      "path": "pages/teaching-design-preview/index",
+      "style": {
+        "navigationBarTitleText": "结构预览"
+      }
+    },
+    {
+      "path": "pages/teaching-design-ai-review/index",
+      "style": {
+        "navigationBarTitleText": "AI 结构点评"
+      }
+    },
+    {
+      "path": "pages/topic-detail/index",
+      "style": {
+        "navigationBarTitleText": "模板详情"
+      }
+    },
+    {
+      "path": "pages/timer/index",
+      "style": {
+        "navigationBarTitleText": "计时训练"
+      }
+    },
+    {
+      "path": "pages/records/index",
+      "style": {
+        "navigationBarTitleText": "训练记录"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "化学片段教学模板库",
+    "navigationBarBackgroundColor": "#f4fbff",
+    "backgroundColor": "#f4fbff"
+  }
+}

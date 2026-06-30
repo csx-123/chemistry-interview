@@ -1,0 +1,18 @@
+{
+  "name": "化学片段教学陪练",
+  "appid": "__UNI__CHEM_TRAINER",
+  "description": "面向厦门、漳州中学化学教师招聘面试的片段教学训练工具",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true
+  }
+}
